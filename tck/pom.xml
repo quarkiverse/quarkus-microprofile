@@ -13,7 +13,7 @@
     <name>Quarkus - MicroProfile - TCK</name>
 
     <properties>
-        <maven.version>3.9.16</maven.version>
+        <maven.version>3.10.3</maven.version>
         <version.dependency.plugin>3.11.0</version.dependency.plugin>
 
         <arquillian.version>1.8.0.Final</arquillian.version>
@@ -64,6 +64,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>jakarta.annotation</groupId>
+                <artifactId>jakarta.annotation-api</artifactId>
+                <version>${jakarta.annotation.version}</version>
+            </dependency>
+
             <!-- The Arquillian BOM overrides the Maven dependencies with 3.6.3, but Quarkus requires 3.8.1 -->
             <dependency>
                 <groupId>org.apache.maven</groupId>
